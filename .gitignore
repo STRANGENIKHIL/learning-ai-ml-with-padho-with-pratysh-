@@ -1,0 +1,29 @@
+# Environment variables
+.env
+*.env
+.env.*
+
+# Python virtual environments
+**/Lib/
+**/Scripts/
+**/Include/
+**/pyvenv.cfg
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache / logs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
